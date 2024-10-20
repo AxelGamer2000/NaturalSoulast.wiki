@@ -1,4 +1,4 @@
-# Item Property Summary
+# Item Propertys Summary
 
 Pebble is a projectile item for “stun” the affected entity.
 -Effects -> slowness 2 for 9 secondes (200 ticks).
